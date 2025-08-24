@@ -22,7 +22,7 @@ export default function App() {
 
   return (
     <div style={{ padding: "20px", fontFamily: "Arial" }}>
-      <h1>🛒 Simple Shop</h1>
+      <h1>🛒 My Shopping Site</h1>
 
       <h2>Products</h2>
       <div style={{ display: "flex", gap: "20px" }}>
